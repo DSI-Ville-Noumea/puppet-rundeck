@@ -12,8 +12,8 @@ class rundeck::params {
   $package_ensure = '2.11.5'
   $service_name = 'rundeckd'
   $manage_repo = true
-  $repo_yum_source = 'http://dl.bintray.com/rundeck/rundeck-rpm/'
-  $repo_yum_gpgkey = 'https://bintray.com/user/downloadSubjectPublicKey?username=rundeck'
+  $repo_yum_source = 'https://packages.rundeck.com/pagerduty/rundeckpro/rpm_any/rpm_any/$basearch'
+  $repo_yum_gpgkey = 'https://packages.rundeck.com/pagerduty/rundeckpro/gpgkey'
   $repo_apt_source = 'https://dl.bintray.com/rundeck/rundeck-deb'
   $repo_apt_key_id = '8756C4F765C9AC3CB6B85D62379CE192D401AB61'
   $repo_apt_keyserver = 'keyserver.ubuntu.com'
