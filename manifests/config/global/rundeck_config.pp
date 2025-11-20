@@ -19,6 +19,8 @@ class rundeck::config::global::rundeck_config {
   $vault_keystorage_approle_authmount   = $rundeck::config::vault_keystorage_approle_authmount
   $vault_keystorage_authbackend         = $rundeck::config::vault_keystorage_authbackend
   $grails_server_url                    = $rundeck::config::grails_server_url
+  $framework_server_url                 = $rundeck::config::framework_server_url
+  $server_useforwardheaders             = $rundeck::config::server_useforwardheaders
   $group                                = $rundeck::config::group
   $gui_config                           = $rundeck::config::gui_config
   $key_storage_type                     = $rundeck::config::key_storage_type
