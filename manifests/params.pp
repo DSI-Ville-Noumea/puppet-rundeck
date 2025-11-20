@@ -260,6 +260,8 @@ class rundeck::params {
   $clustermode_enabled = false
 
   $grails_server_url = "http://${facts['networking']['fqdn']}:4440"
+  $framework_server_url = $grails_server_url
+  $server_useforwardheaders = true
 
   $database_config = {
     'type'            => 'h2',

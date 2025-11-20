@@ -58,6 +58,10 @@ grails {
 grails.mail.default.from = "<%= @mail_config['defaults.from'] %>"
 <%- end -%>
 grails.serverURL = "<%= @grails_server_url %>"
+framework.server.url = "<%= @framework_server_url %>"
+
+server.useForwardHeaders = <%= @server_useforwardheaders %>
+
 rundeck.clusterMode.enabled = "<%= @clustermode_enabled %>"
 <%- if @execution_mode -%>
 rundeck.executionMode = "<%= @execution_mode %>"

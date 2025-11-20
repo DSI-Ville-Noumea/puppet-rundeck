@@ -21,6 +21,7 @@ class rundeck::config {
   $file_default_mode                  = $rundeck::file_default_mode
   $file_keystorage_dir                = $rundeck::file_keystorage_dir
   $file_keystorage_keys               = $rundeck::file_keystorage_keys
+  $framework_server_url               = $rundeck::framework_server_url
   $vault_keystorage_prefix            = $rundeck::vault_keystorage_prefix
   $vault_keystorage_url               = $rundeck::vault_keystorage_url
   $vault_keystorage_approle_approleid = $rundeck::vault_keystorage_approle_approleid
@@ -74,6 +75,7 @@ class rundeck::config {
   $user                               = $rundeck::user
   $security_roles_array_enabled       = $rundeck::security_roles_array_enabled
   $security_roles_array               = $rundeck::security_roles_array
+  $server_useforwardheaders           = $rundeck::server_useforwardheaders
 
   File {
     owner  => $user,
